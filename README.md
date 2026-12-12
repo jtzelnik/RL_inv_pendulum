@@ -1,4 +1,4 @@
-# Pendulum
+# Deep RL Pendulum & Low Level Interface
 
 ![DQN controlling the physical cart-pendulum](docs/media/pendulum_small.gif)
 
